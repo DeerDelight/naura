@@ -1,0 +1,18 @@
+{
+  "base_freq": 200.0,
+  "volume_pct": 4.0,
+  "idle_active_s": 60,
+  "idle_micro_s": 180,
+  "idle_short_s": 600,
+  "idle_long_s": 1800,
+  "freq_active": 40.0,
+  "freq_micro": 18.0,
+  "freq_short": 10.0,
+  "freq_long": 6.0,
+  "freq_away": 3.0,
+  "audio_min_peak": 0.01,
+  "audio_idle_cap_hz": 8.0,
+  "transition_down_hz_s": 0.06,
+  "transition_up_hz_s": 0.4,
+  "poll_interval_s": 5.0
+}
